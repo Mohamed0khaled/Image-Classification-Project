@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Models and results (large files)
+models/
+results/
+figures/
+
+# Saved Keras/TensorFlow models
+*.h5
+
+# Do NOT commit main script used for notebook copy-paste
+main.py
+
+# Pipenv / Poetry
+Pipfile.lock
+
+# Editor directories and files
+.vscode/
+.idea/
